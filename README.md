@@ -64,6 +64,6 @@ Built as a pre-university portfolio project while preparing for a Fintech degree
 
 Built by Jingxi-Tan — Foundation in Arts student preparing for a Fintech degree at APU.
 
-Connect with me on [LinkedIn](your-linkedin-url-here)
+Connect with me on [LinkedIn](www.linkedin.com/in/jingxi-tan)
 
 📧 Open to internship and collaboration opportunities in Fintech.
